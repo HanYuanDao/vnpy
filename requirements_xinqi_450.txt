@@ -1,0 +1,49 @@
+# 新期 vn.py 4.5.0：由 install_osx.sh 读取组件目录、版本分支和固定提交。
+# RiskManager 运行版为 1.0.4，2.0.1 独立保存，不参与安装。
+-e .
+-e ./src/vnpy-algotrading  # codex/xinqi-algotrading-1.1.1 bee959dc464749f7cce66e766249ccdbb2d4869a
+-e ./src/vnpy-chartwizard  # codex/xinqi-chartwizard-1.1.1 9c7c5b54aa19858e79cd338a32b7a23e89a4dfed
+-e ./src/vnpy-ctabacktester  # codex/xinqi-ctabacktester-1.4.0 f30e3cf0a57a50e277daf78743fbf80e83b98272
+-e ./src/vnpy-ctastrategy  # codex/xinqi-cta-1.5.0 eaaedf14583875396d36d0922f748454e270ef41
+-e ./src/vnpy-datamanager  # codex/xinqi-datamanager-1.2.1 b77d5ed854ff20237904d781b0f77ef31c323557
+-e ./src/vnpy-mongodb  # codex/xinqi-mongodb-1.1.1 3c0c1d3c7fea2019f4e8e649e97f8725fc6b1387
+-e ./src/vnpy-optionmaster  # codex/xinqi-optionmaster-1.3.1 5246d94a18e3cf6284b65d23121dffed464373ac
+-e ./src/vnpy-paperaccount  # codex/xinqi-paperaccount-1.1.1 1167dec502331c3f4385972631de2e89dac80f71
+-e ./src/vnpy-portfoliomanager  # codex/xinqi-portfoliomanager-1.1.1 6a16078b0d45522602a8a63c82278a8bea447a30
+-e ./src/vnpy-portfoliostrategy  # codex/xinqi-portfoliostrategy-1.3.1 326ad694ac8439807690f085f8d1c36337a705e3
+-e ./src/vnpy-riskmanager  # codex/xinqi-risk-1.0.4 5e1ff6f039395e6799ae1341cbceddacbb8225db
+-e ./src/vnpy-rpcservice  # codex/xinqi-rpcservice-1.1.1 a1cbb83f04516a20b8fd36016b83b31a0518c82d
+-e ./src/vnpy-scripttrader  # codex/xinqi-scripttrader-1.2.1 bcdd9ba84f38699a641f7f045cddfb647e6ae9d5
+-e ./src/vnpy-spreadtrading  # codex/xinqi-spreadtrading-1.4.1 51c9fdfb506179927c0f0a9bd62fff5663dc0633
+-e ./src/vnpy-sqlite  # codex/xinqi-sqlite-1.1.4 23e49328104ea7a2efcbd6051ce71e55c3095597
+-e ./src/vnpy-vtp  # codex/xinqi-vtp-0.0.1 5f39d73aa46f5416d3f638ff54687c01edb4abdf
+-e ./src/vnpy-webtrader  # codex/xinqi-webtrader-1.1.1 8a540ba35e406fd8b472f5f3f9aecf6edad846cc
+
+# macOS / Python 3.13：固定本次验证过的直接依赖版本。
+deap==1.4.3
+exchange-calendars==4.13.1
+fastapi==0.134.0
+loguru==0.7.3
+matplotlib==3.10.8
+nbformat==5.10.4
+numpy==2.2.3
+pandas==3.0.0
+passlib==1.7.4
+peewee==4.0.0
+plotly==6.5.2
+pydantic==2.12.5
+pymongo==4.16.0
+pyqtgraph==0.14.0
+pyside6==6.8.2.1
+python-jose==3.5.0
+python-multipart==0.0.22
+pyzmq==27.1.0
+qdarkstyle==3.2.3
+qrcode==8.3.1
+requests==2.34.2
+scipy==1.17.1
+ta-lib==0.6.4
+tqdm==4.67.2
+tzlocal==5.3.1
+uvicorn==0.41.0
+websockets==16.0

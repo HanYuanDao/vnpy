@@ -34,7 +34,15 @@ SETTINGS: dict = {
     "database.host": "",
     "database.port": 0,
     "database.user": "",
-    "database.password": ""
+    "database.password": "",
+
+    "vtp.http_base": "",
+    "vtp.client_version": "",
+    "vtp.mac_address": "",
+    "tickx.database": "",
+    "tickx.collection": "",
+    "tick_report.database": "",
+    "tick_report.collection": ""
 }
 
 

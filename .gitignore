@@ -22,6 +22,14 @@ dist
 
 # VeighNa
 .vntrader
+vt_setting.json
+connect_vtp.json
+vtp_debug.json
+/examples/debug_vtp_md_api.py
+/examples/debug_vtp_td_api.py
+
+# 新期组件由各自的 Git 仓库管理
+/src/vnpy-*/
 
 # Visual Studio intermediate files
 *.exp

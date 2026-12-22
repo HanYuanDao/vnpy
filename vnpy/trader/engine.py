@@ -173,7 +173,9 @@ class MainEngine:
         self.convert_order_request: Callable[[OrderRequest, str, bool, bool], list[OrderRequest]] = oms_engine.convert_order_request
         self.get_converter: Callable[[str], OffsetConverter | None] = oms_engine.get_converter
 
-        self.add_engine(EmailEngine)
+        # 兼容尚未迁移到 send_notification 的应用，旧接口仅发送邮件。
+        email_engine: EmailEngine = self.add_engine(EmailEngine)
+        self.send_email = email_engine.send_email
         self.add_engine(WechatEngine)
 
     def write_log(self, msg: str, source: str = "MainEngine") -> None:

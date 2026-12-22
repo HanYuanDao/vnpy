@@ -1,0 +1,19 @@
+[Unit]
+Description=XinQi futures tick count reports
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=xinqi-tick-report
+UMask=0027
+EnvironmentFile=-/etc/xinqi-tick-report.env
+ExecStart=/usr/bin/java -Xmx512m -jar /opt/xinqi-tick-report/tick-report.jar run /var/lib/xinqi-tick-report
+Restart=on-failure
+RestartSec=60
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
